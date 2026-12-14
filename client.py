@@ -1,4 +1,4 @@
-#from restaurant
+#from restaurante
 
 #elegir que rol eres
 restaurante = restaurante("Crustacio Crujuente") 
